@@ -25,7 +25,7 @@
   - Time-series forecasting with LSTM networks (94.3% accuracy) and a real-time React/Plotly dashboard.
   - `Python`, `LSTM`, `React`, `Plotly`
 
-- [mohitcoder.ninja/](https://www.mohitcoder.ninja/)
+- [mohitcoder.tekins.in](https://mohitcoder.tekins.in/)
 
   - The web app you are currently looking at.
   - `React`, `TypeScript`
