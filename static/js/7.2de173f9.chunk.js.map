@@ -1,0 +1,1 @@
+{"version":3,"sources":["data/tabs/skills.md"],"names":["module","exports"],"mappings":"6HAAAA,EAAOC,QAAU,IAA0B","file":"static/js/7.2de173f9.chunk.js","sourcesContent":["module.exports = __webpack_public_path__ + \"static/media/skills.b43fc4e6.md\";"],"sourceRoot":""}

@@ -1,0 +1,2 @@
+(this["webpackJsonpdeveloper-portfolio-app"]=this["webpackJsonpdeveloper-portfolio-app"]||[]).push([[4],{170:function(p,o,e){p.exports=e.p+"static/media/education.d97cc5be.md"}}]);
+//# sourceMappingURL=4.c452417a.chunk.js.map

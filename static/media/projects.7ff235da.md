@@ -1,6 +1,31 @@
 ### Some of the projects I've worked on so far
 
-- [mohitjain.tech](http://mohitjain.tech/)
+- Enterprise Document Intelligence Helpdesk \[_Indian Railways, 2026_\]
+
+  - Scalable RAG and multi-agent platform for indexing and querying 500-page regulated documents with high retrieval precision.
+  - `RAG`, `Multi-agent`, `Embeddings`
+
+- AI-Native Internal SDLC Platform \[_2026_\]
+
+  - Event-triggered agentic engineering platform integrating Claude, MCP and JIRA with audit logging, evaluation gates and governance controls.
+  - `Claude`, `MCP`, `JIRA`
+
+- Organizational Information Agent (CTK Agent) \[_2026_\]
+
+  - Internal enterprise knowledge agent with unified, permission-aware retrieval across organizational data sources.
+  - `RAG`, `Agents`, `Access control`
+
+- Forest Simulator & CV Data Pipeline \[_2023 – 2024_\]
+
+  - Large-scale synthetic data generation and export pipeline preparing environmental datasets for computer vision training.
+  - `Python`, `Computer Vision`, `Data pipelines`
+
+- Inter-Stellar LSTM Forecasting \[_2020_\]
+
+  - Time-series forecasting with LSTM networks (94.3% accuracy) and a real-time React/Plotly dashboard.
+  - `Python`, `LSTM`, `React`, `Plotly`
+
+- [mohitcoder.tekins.in](https://mohitcoder.tekins.in/)
 
   - The web app you are currently looking at.
   - `React`, `TypeScript`
@@ -18,7 +43,7 @@
 - [SentimentAnalysis](https://github.com/mohitj27/SentimentAnalysis)
 
   - Application that detect the sentiment of the typed in comment or message.
-  - `Aws sageMaker,Lambda,S3`, `Python`, `Serverless Functions`
+  - `AWS sageMaker,Lambda,S3`, `Python`, `Serverless Functions`
 
 - [tfjs-image-classifier](https://github.com/mohitj27/rock-paper-scissor)
 
