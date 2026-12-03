@@ -12,10 +12,10 @@ exports[`<Diploma /> should render correctly 1`] = `
         class="title-0-2-1"
         currentitem="false"
         data-class="tip-0-2-2"
-        data-tip="Long story short, I've been thinking about pursuing a postgraduate degree in software engineering for a while now but, eventually, I've decided to go my way. So, here it is, my self-curated apprenticeship program in software engineering! I will be attending courses listed below and will be doing practical assignments throughout my studies but it won't necessarily be my priority to pursue any form of 'certificate of completion'. We'll all see how it goes. :)"
+        data-tip="Long Story Short, i want to do something cool like Iron man , so I am here now and I completed below listed Subjects to get the Bachelors degree in computer Science"
       >
         <h2>
-          Apprenticeship in Software Engineering
+          B.tech In Computer Science
         </h2>
         <svg
           aria-hidden="true"
@@ -33,7 +33,7 @@ exports[`<Diploma /> should render correctly 1`] = `
           />
         </svg>
         <p>
-          Specialization in Data Science
+          Software Engineering
         </p>
       </div>
       <div
@@ -46,14 +46,9 @@ exports[`<Diploma /> should render correctly 1`] = `
           <summary>
             <span
               currentitem="false"
-              data-tip="01/03/2021 - 31/07/2021"
+              data-tip="01/08/2015 - 31/12/2015"
             >
-              1. Semester
-              <span
-                class="overDue-0-2-8"
-              >
-                overdue
-              </span>
+              1st Semester
             </span>
           </summary>
           <details
@@ -62,9 +57,31 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
+                data-tip="NaN% done"
+              >
+                Applied Mathematics-I
+              </span>
+              <div
+                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
+              >
+                <div
+                  style="height: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                />
+              </div>
+            </summary>
+            <div
+              class="bookPanel-0-2-11"
+            />
+          </details>
+          <details
+            class="courseDetails-0-2-9"
+          >
+            <summary>
+              <span
+                currentitem="false"
                 data-tip="100% done"
               >
-                SWE 510 Introduction to Programming and Data Structures
+                Applied Physics-I
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
@@ -116,14 +133,14 @@ exports[`<Diploma /> should render correctly 1`] = `
                   </svg>
                 </span>
                 <a
-                  aria-label="C Programming with Linux Professional Certificate"
+                  aria-label="Interference and Diffraction"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.edx.org/professional-certificate/dartmouth-imtx-c-programming-with-linux"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  C Programming with Linux Professional Certificate
+                  Interference and Diffraction
                 </a>
               </li>
               <li
@@ -165,135 +182,14 @@ exports[`<Diploma /> should render correctly 1`] = `
                   </svg>
                 </span>
                 <a
-                  aria-label="Programming & Data Structures in C++ MicroBachelors Program"
+                  aria-label="Theory of relativity and Nuclear physics"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.edx.org/microbachelors/nyux-programming-data-structures"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Programming & Data Structures in C++ MicroBachelors Program
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="23% done"
-              >
-                SWE 512 Data Structures and Algorithms
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 23%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="13% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 207.72210625535712px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Intro to Data Structures and Algorithms"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.udacity.com/course/data-structures-and-algorithms-in-python--ud513"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Intro to Data Structures and Algorithms
-                </a>
-              </li>
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="33% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 159.96989792079225px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Computer Science Algorithms"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://brilliant.org/paths/computer-science-algorithms/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Computer Science Algorithms
+                  Theory of relativity and Nuclear physics
                 </a>
               </li>
             </div>
@@ -306,7 +202,7 @@ exports[`<Diploma /> should render correctly 1`] = `
                 currentitem="false"
                 data-tip="100% done"
               >
-                SWE 514 Introduction to Object Oriented Programming
+                Fundamentals of computing
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
@@ -358,18 +254,80 @@ exports[`<Diploma /> should render correctly 1`] = `
                   </svg>
                 </span>
                 <a
-                  aria-label="Object Oriented Programming in Java Specialization"
+                  aria-label="Operating Systems"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/specializations/object-oriented-programming"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Object Oriented Programming in Java Specialization
+                  Operating Systems
+                </a>
+              </li>
+              <li
+                class="bookItem-0-2-13"
+              >
+                <span
+                  currentitem="false"
+                  data-tip="100% done"
+                >
+                  <svg
+                    class="CircularProgressbar progress-0-2-14"
+                    data-test-id="CircularProgressbar"
+                    viewBox="0 0 100 100"
+                  >
+                    <path
+                      class="CircularProgressbar-trail"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                    <path
+                      class="CircularProgressbar-path"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                  </svg>
+                </span>
+                <a
+                  aria-label="Basics of programming"
+                  data-class="toolTip-0-2-12"
+                  data-place="right"
+                  href=""
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Basics of programming
                 </a>
               </li>
             </div>
           </details>
+        </details>
+        <details
+          class="root-0-2-7"
+          open=""
+        >
+          <summary>
+            <span
+              currentitem="false"
+              data-tip="01/01/2016 - 30/05/2016"
+            >
+              2nd Semester
+            </span>
+          </summary>
           <details
             class="courseDetails-0-2-9"
           >
@@ -378,7 +336,7 @@ exports[`<Diploma /> should render correctly 1`] = `
                 currentitem="false"
                 data-tip="100% done"
               >
-                SWE 517 Database Systems
+                Applied Matheatics -II
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
@@ -430,14 +388,14 @@ exports[`<Diploma /> should render correctly 1`] = `
                   </svg>
                 </span>
                 <a
-                  aria-label="Introduction to Databases MicroBachelors Program"
+                  aria-label="Partial Differentiation , Multiple Integrals"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.edx.org/microbachelors/nyux-introduction-to-databases"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Introduction to Databases MicroBachelors Program
+                  Partial Differentiation , Multiple Integrals
                 </a>
               </li>
             </div>
@@ -450,7 +408,7 @@ exports[`<Diploma /> should render correctly 1`] = `
                 currentitem="false"
                 data-tip="100% done"
               >
-                SWE 518 Principles of Software Engineering
+                Applied Physics -II
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
@@ -502,322 +460,18 @@ exports[`<Diploma /> should render correctly 1`] = `
                   </svg>
                 </span>
                 <a
-                  aria-label="Software Engineering Essentials"
+                  aria-label="Electromagnetic Theory and band thery of solids"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.edx.org/course/software-engineering-essentials"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Software Engineering Essentials
-                </a>
-              </li>
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="100% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Software Development Process"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.udacity.com/course/software-development-process--ud805"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Software Development Process
+                  Electromagnetic Theory and band thery of solids
                 </a>
               </li>
             </div>
           </details>
-          <details
-            class="courseDetails-0-2-9"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="15% done"
-              >
-                MAT 510 Mathematics I
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 15%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="29% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 169.52033958770522px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Math Foundations"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://brilliant.org/paths/math-foundations/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Math Foundations
-                </a>
-              </li>
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Logic Foundations"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://brilliant.org/paths/logic-foundations/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Logic Foundations
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9 optional-0-2-10"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="Optional Content: 0% done"
-              >
-                ENG 510 English I
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="The Pronunciation of American English Specialization"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.coursera.org/specializations/american-english-pronunciation"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  The Pronunciation of American English Specialization
-                </a>
-              </li>
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Learn English: Beginning Grammar Specialization"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.coursera.org/specializations/learn-english-beginning-grammar"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Learn English: Beginning Grammar Specialization
-                </a>
-              </li>
-            </div>
-          </details>
-        </details>
-        <details
-          class="root-0-2-7"
-          open=""
-        >
-          <summary>
-            <span
-              currentitem="false"
-              data-tip="01/08/2021 - 31/12/2021"
-            >
-              2. Semester
-            </span>
-          </summary>
           <details
             class="courseDetails-0-2-9"
           >
@@ -826,7 +480,7 @@ exports[`<Diploma /> should render correctly 1`] = `
                 currentitem="false"
                 data-tip="100% done"
               >
-                SWE 520 Python Programming
+                Introduction to programming
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
@@ -878,495 +532,14 @@ exports[`<Diploma /> should render correctly 1`] = `
                   </svg>
                 </span>
                 <a
-                  aria-label="Python 3 Programming Specialization"
+                  aria-label="Concept of Algorithms,Arrays,Structure and union"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/specializations/python-3-programming"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Python 3 Programming Specialization
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="25% done"
-              >
-                SWE 521 Secure Software Development
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 25%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="25% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 179.0707812546182px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Secure Coding Practices Specialization"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.coursera.org/specializations/secure-coding-practices"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Secure Coding Practices Specialization
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="0% done"
-              >
-                SWE 523 Software Requirements Engineering
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Requirements Engineering: Secure Software Specifications Specialization"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.coursera.org/specializations/requirements-engineering-secure-software"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Requirements Engineering: Secure Software Specifications Specialization
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="17% done"
-              >
-                SWE 524 Software Design and Architecture
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 17%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Software Design and Architecture Specialization"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.coursera.org/specializations/software-design-architecture"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Software Design and Architecture Specialization
-                </a>
-              </li>
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="33% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 159.96989792079225px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Software Architecture & Design"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.udacity.com/course/software-architecture-design--ud821"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Software Architecture & Design
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="0% done"
-              >
-                SWE 527 Software Development Lifecycle
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Software Development Lifecycle Specialization"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.coursera.org/specializations/software-development-lifecycle"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Software Development Lifecycle Specialization
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="0% done"
-              >
-                MAT 520 Mathematics II
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Intermediate Math"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://brilliant.org/paths/intermediate-math/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Intermediate Math
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9 optional-0-2-10"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="Optional Content: 0% done"
-              >
-                ENG 520 English II
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Learn English: Intermediate Grammar Specialization"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.coursera.org/specializations/intermediate-grammar"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Learn English: Intermediate Grammar Specialization
+                  Concept of Algorithms,Arrays,Structure and union
                 </a>
               </li>
             </div>
@@ -1379,9 +552,9 @@ exports[`<Diploma /> should render correctly 1`] = `
           <summary>
             <span
               currentitem="false"
-              data-tip="01/01/2022 - 31/05/2022"
+              data-tip="01/07/2016 - 31/12/2016"
             >
-              3. Semester
+              3rd Semester
             </span>
           </summary>
           <details
@@ -1390,15 +563,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="53% done"
+                data-tip="100% done"
               >
-                SWE 530 Introduction to Operating Systems
+                Applied Mathematics -III
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 53%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -1410,7 +583,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="38% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -1439,68 +612,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 148.03184583715105px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Introduction to Operating Systems"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.udacity.com/course/introduction-to-operating-systems--ud923"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Introduction to Operating Systems
-                </a>
-              </li>
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="67% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
                       style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 78.791143752032px;"
-                    />
                   </svg>
                 </span>
                 <a
-                  aria-label="Introduction to Linux"
+                  aria-label="Fourier Series,Difference Equation and Numerical methods"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.edx.org/course/introduction-to-linux"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Introduction to Linux
+                  Fourier Series,Difference Equation and Numerical methods
                 </a>
               </li>
             </div>
@@ -1511,15 +635,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="0% done"
+                data-tip="100% done"
               >
-                SWE 532 Design and Analysis of Algorithms
+                Foundation of Computer Science
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -1531,7 +655,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -1560,19 +684,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Algorithms Specialization"
+                  aria-label="Formal logic , Principal of mathematical induction and Groups"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/specializations/algorithms"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Algorithms Specialization
+                  Formal logic , Principal of mathematical induction and Groups
                 </a>
               </li>
             </div>
@@ -1583,15 +707,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="0% done"
+                data-tip="100% done"
               >
-                SWE 533 Computer Networking
+                Switching Theory and Logic Design
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -1603,7 +727,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -1632,19 +756,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Introduction to Networking"
+                  aria-label="Number Systems and Codes"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.edx.org/course/introduction-to-networking"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Introduction to Networking
+                  Number Systems and Codes
                 </a>
               </li>
               <li
@@ -1652,7 +776,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -1681,91 +805,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Computer Networking"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.udacity.com/course/computer-networking--ud436"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Computer Networking
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="0% done"
-              >
-                SWE 535 Software Quality Assurance and Reliability
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
                       style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
                   </svg>
                 </span>
                 <a
-                  aria-label="Software Analysis & Testing"
+                  aria-label="Synchronous Sequential Circuits and algorithmic state machine"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.udacity.com/course/software-analysis-testing--ud333"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Software Analysis & Testing
+                  Synchronous Sequential Circuits and algorithmic state machine
                 </a>
               </li>
             </div>
@@ -1776,15 +828,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="0% done"
+                data-tip="100% done"
               >
-                SWE 536 Software Verification and Validation
+                Data Structures
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -1796,7 +848,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -1825,19 +877,68 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Software Testing and Automation Specialization"
+                  aria-label="Trees and application of trees"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/specializations/software-testing-automation"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Software Testing and Automation Specialization
+                  Trees and application of trees
+                </a>
+              </li>
+              <li
+                class="bookItem-0-2-13"
+              >
+                <span
+                  currentitem="false"
+                  data-tip="100% done"
+                >
+                  <svg
+                    class="CircularProgressbar progress-0-2-14"
+                    data-test-id="CircularProgressbar"
+                    viewBox="0 0 100 100"
+                  >
+                    <path
+                      class="CircularProgressbar-trail"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                    <path
+                      class="CircularProgressbar-path"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                  </svg>
+                </span>
+                <a
+                  aria-label="Searching and sorting"
+                  data-class="toolTip-0-2-12"
+                  data-place="right"
+                  href=""
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Searching and sorting
                 </a>
               </li>
             </div>
@@ -1848,15 +949,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="0% done"
+                data-tip="100% done"
               >
-                MAT 530 Mathematics III
+                Computer Graphics and Multimedia
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -1868,7 +969,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -1897,50 +998,27 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Road to Calculus + Advanced Math"
+                  aria-label="Components of Computer Graphics System"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://brilliant.org/paths/calculus-advanced-math/"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Road to Calculus + Advanced Math
+                  Components of Computer Graphics System
                 </a>
               </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9 optional-0-2-10"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="Optional Content: 0% done"
-              >
-                ENG 530 English III
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
               <li
                 class="bookItem-0-2-13"
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -1969,19 +1047,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Learn English: Advanced Grammar and Punctuation Specialization"
+                  aria-label="Shading Models and Data compression"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/specializations/advanced-grammar-punctuation"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Learn English: Advanced Grammar and Punctuation Specialization
+                  Shading Models and Data compression
                 </a>
               </li>
             </div>
@@ -1994,9 +1072,9 @@ exports[`<Diploma /> should render correctly 1`] = `
           <summary>
             <span
               currentitem="false"
-              data-tip="01/06/2022 - 31/10/2022"
+              data-tip="01/01/2017 - 30/05/2017"
             >
-              4. Semester
+              4th Semester
             </span>
           </summary>
           <details
@@ -2005,15 +1083,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="0% done"
+                data-tip="100% done"
               >
-                SWE 540 Computer Systems Security
+                Applied Mathematics - IV
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -2025,7 +1103,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -2054,19 +1132,68 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Introduction to Cyber Security Specialization"
+                  aria-label="Partial differential Equation"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/specializations/intro-cyber-security"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Introduction to Cyber Security Specialization
+                  Partial differential Equation
+                </a>
+              </li>
+              <li
+                class="bookItem-0-2-13"
+              >
+                <span
+                  currentitem="false"
+                  data-tip="100% done"
+                >
+                  <svg
+                    class="CircularProgressbar progress-0-2-14"
+                    data-test-id="CircularProgressbar"
+                    viewBox="0 0 100 100"
+                  >
+                    <path
+                      class="CircularProgressbar-trail"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                    <path
+                      class="CircularProgressbar-path"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                  </svg>
+                </span>
+                <a
+                  aria-label="Probabilty theory"
+                  data-class="toolTip-0-2-12"
+                  data-place="right"
+                  href=""
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Probabilty theory
                 </a>
               </li>
             </div>
@@ -2077,15 +1204,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="0% done"
+                data-tip="100% done"
               >
-                SWE 541 Managing Software Development
+                Theory of Computation
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -2097,7 +1224,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -2126,19 +1253,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Software Product Management Specialization"
+                  aria-label="DFA & NFA"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/specializations/product-management"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Software Product Management Specialization
+                  DFA & NFA
                 </a>
               </li>
               <li
@@ -2146,7 +1273,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -2175,19 +1302,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Agile Project Management Professional Certificate"
+                  aria-label="PDA, Turing Machine"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.edx.org/professional-certificate/umd-usmx-agile-project-management"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Agile Project Management Professional Certificate
+                  PDA, Turing Machine
                 </a>
               </li>
             </div>
@@ -2198,15 +1325,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="0% done"
+                data-tip="100% done"
               >
-                SWE 542 Introduction to Systems Engineering
+                Database Management Systems
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -2218,7 +1345,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -2247,19 +1374,68 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Introduction to Systems Engineering"
+                  aria-label="Introductory concepts of DBMS"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/learn/systems-engineering"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Introduction to Systems Engineering
+                  Introductory concepts of DBMS
+                </a>
+              </li>
+              <li
+                class="bookItem-0-2-13"
+              >
+                <span
+                  currentitem="false"
+                  data-tip="100% done"
+                >
+                  <svg
+                    class="CircularProgressbar progress-0-2-14"
+                    data-test-id="CircularProgressbar"
+                    viewBox="0 0 100 100"
+                  >
+                    <path
+                      class="CircularProgressbar-trail"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                    <path
+                      class="CircularProgressbar-path"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                  </svg>
+                </span>
+                <a
+                  aria-label="Functional Dependency and transaction Management"
+                  data-class="toolTip-0-2-12"
+                  data-place="right"
+                  href=""
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Functional Dependency and transaction Management
                 </a>
               </li>
             </div>
@@ -2270,15 +1446,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="0% done"
+                data-tip="100% done"
               >
-                SWE 544 Human Computer Interaction
+                Object Oriented Programming
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -2290,7 +1466,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -2319,163 +1495,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Human-Computer Interaction"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.udacity.com/course/human-computer-interaction--ud400"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Human-Computer Interaction
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="0% done"
-              >
-                DSC 540 Introduction to Statistics and Probability
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
                       style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
                   </svg>
                 </span>
                 <a
-                  aria-label="Probability & Statistics"
+                  aria-label="OOP methods"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://brilliant.org/paths/probability-statistics/"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Probability & Statistics
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="0% done"
-              >
-                MAT 540 Mathematics IV
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="College Mathematics"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://brilliant.org/paths/college-mathematics/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  College Mathematics
+                  OOP methods
                 </a>
               </li>
               <li
@@ -2483,7 +1515,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -2512,91 +1544,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Infinity & Number Theory"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://brilliant.org/paths/infinity-number-theory/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Infinity & Number Theory
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9 optional-0-2-10"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="Optional Content: 0% done"
-              >
-                ENG 540 English IV
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
                       style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
                   </svg>
                 </span>
                 <a
-                  aria-label="Learn English: Writing Effectively with Complex Sentences Specialization"
+                  aria-label="Generic classes and functions"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/specializations/learn-english-writing-grammar-complex-sentences"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Learn English: Writing Effectively with Complex Sentences Specialization
+                  Generic classes and functions
                 </a>
               </li>
             </div>
@@ -2609,9 +1569,9 @@ exports[`<Diploma /> should render correctly 1`] = `
           <summary>
             <span
               currentitem="false"
-              data-tip="01/11/2022 - 31/03/2023"
+              data-tip="01/08/2017 - 31/12/2017"
             >
-              5. Semester
+              5th Semester
             </span>
           </summary>
           <details
@@ -2620,15 +1580,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="0% done"
+                data-tip="100% done"
               >
-                SWE 550 Cloud Computing
+                Algorithms Design And Analysis
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -2640,7 +1600,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -2669,19 +1629,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Cloud Computing Specialization"
+                  aria-label="Asymptotic Notations for time and space complexity"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/specializations/cloud-computing"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Cloud Computing Specialization
+                  Asymptotic Notations for time and space complexity
                 </a>
               </li>
               <li
@@ -2689,7 +1649,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -2718,19 +1678,68 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Cloud Application Development Foundations Professional Certificate"
+                  aria-label="Dynamic Programming"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.edx.org/professional-certificate/ibm-cloud-application-development-foundations"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Cloud Application Development Foundations Professional Certificate
+                  Dynamic Programming
+                </a>
+              </li>
+              <li
+                class="bookItem-0-2-13"
+              >
+                <span
+                  currentitem="false"
+                  data-tip="100% done"
+                >
+                  <svg
+                    class="CircularProgressbar progress-0-2-14"
+                    data-test-id="CircularProgressbar"
+                    viewBox="0 0 100 100"
+                  >
+                    <path
+                      class="CircularProgressbar-trail"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                    <path
+                      class="CircularProgressbar-path"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                  </svg>
+                </span>
+                <a
+                  aria-label="Greeedy Algorithms"
+                  data-class="toolTip-0-2-12"
+                  data-place="right"
+                  href=""
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Greeedy Algorithms
                 </a>
               </li>
             </div>
@@ -2741,15 +1750,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="0% done"
+                data-tip="100% done"
               >
-                DSC 550 Introduction to Data Science
+                Software Engineering
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -2761,7 +1770,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -2790,19 +1799,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Intro to Data Science"
+                  aria-label="Intro to Software Engineering"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.udacity.com/course/intro-to-data-science--ud359"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Intro to Data Science
+                  Intro to Software Engineering
                 </a>
               </li>
               <li
@@ -2810,7 +1819,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -2839,19 +1848,68 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Introduction to Data Science Specialization"
+                  aria-label="Software Project planning"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/specializations/introduction-data-science"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Introduction to Data Science Specialization
+                  Software Project planning
+                </a>
+              </li>
+              <li
+                class="bookItem-0-2-13"
+              >
+                <span
+                  currentitem="false"
+                  data-tip="100% done"
+                >
+                  <svg
+                    class="CircularProgressbar progress-0-2-14"
+                    data-test-id="CircularProgressbar"
+                    viewBox="0 0 100 100"
+                  >
+                    <path
+                      class="CircularProgressbar-trail"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                    <path
+                      class="CircularProgressbar-path"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                  </svg>
+                </span>
+                <a
+                  aria-label="Software Design and testing"
+                  data-class="toolTip-0-2-12"
+                  data-place="right"
+                  href=""
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Software Design and testing
                 </a>
               </li>
             </div>
@@ -2862,15 +1920,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="0% done"
+                data-tip="100% done"
               >
-                DSC 553 Python for Data Science
+                Java Programming
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -2882,7 +1940,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -2911,19 +1969,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Data Science Fundamentals with Python and SQL Specialization"
+                  aria-label="Java Fundamentals"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/specializations/data-science-fundamentals-python-sql"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Data Science Fundamentals with Python and SQL Specialization
+                  Java Fundamentals
                 </a>
               </li>
               <li
@@ -2931,7 +1989,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -2960,19 +2018,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Applied Data Science with Python Specialization"
+                  aria-label="File Handling In java"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/specializations/data-science-python"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Applied Data Science with Python Specialization
+                  File Handling In java
                 </a>
               </li>
             </div>
@@ -2983,15 +2041,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="0% done"
+                data-tip="100% done"
               >
-                DSC 555 Introduction to Artificial Intelligence
+                Communication Skills for professionals
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -3003,7 +2061,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -3032,19 +2090,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Intro to Artificial Intelligence"
+                  aria-label="Organizational Communication"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.udacity.com/course/intro-to-artificial-intelligence--cs271"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Intro to Artificial Intelligence
+                  Organizational Communication
                 </a>
               </li>
               <li
@@ -3052,7 +2110,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -3081,285 +2139,18 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="IBM Applied AI Professional Certificate"
+                  aria-label=""
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/professional-certificates/applied-artifical-intelligence-ibm-watson-ai"
+                  href="Report Writing , Listening and speaking skills"
                   rel="noopener noreferrer"
                   target="_blank"
-                >
-                  IBM Applied AI Professional Certificate
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="0% done"
-              >
-                DSC 556 Machine Learning
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Machine Learning"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.coursera.org/learn/machine-learning"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Machine Learning
-                </a>
-              </li>
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="IBM Data Science Professional Certificate"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.coursera.org/professional-certificates/ibm-data-science"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  IBM Data Science Professional Certificate
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="0% done"
-              >
-                MAT 550 Discrete Mathematics
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Introduction to Discrete Mathematics for Computer Science Specialization"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.coursera.org/specializations/discrete-mathematics"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Introduction to Discrete Mathematics for Computer Science Specialization
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9 optional-0-2-10"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="Optional Content: 0% done"
-              >
-                ENG 550 English V
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Learn English: Advanced Academic Speaking and Listening Specialization"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.coursera.org/specializations/speaklistenenglish"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Learn English: Advanced Academic Speaking and Listening Specialization
-                </a>
               </li>
             </div>
           </details>
@@ -3371,9 +2162,9 @@ exports[`<Diploma /> should render correctly 1`] = `
           <summary>
             <span
               currentitem="false"
-              data-tip="01/04/2023 - 30/08/2023"
+              data-tip="01/01/2018 - 30/05/2018"
             >
-              6. Semester
+              6th Semester
             </span>
           </summary>
           <details
@@ -3382,15 +2173,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="0% done"
+                data-tip="100% done"
               >
-                DSC 560 Deep Learning
+                Compiler Design
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -3402,7 +2193,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -3431,19 +2222,68 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Deep Learning Specialization"
+                  aria-label="Brief Overview of subject"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/specializations/deep-learning"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Deep Learning Specialization
+                  Brief Overview of subject
+                </a>
+              </li>
+              <li
+                class="bookItem-0-2-13"
+              >
+                <span
+                  currentitem="false"
+                  data-tip="100% done"
+                >
+                  <svg
+                    class="CircularProgressbar progress-0-2-14"
+                    data-test-id="CircularProgressbar"
+                    viewBox="0 0 100 100"
+                  >
+                    <path
+                      class="CircularProgressbar-trail"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                    <path
+                      class="CircularProgressbar-path"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                  </svg>
+                </span>
+                <a
+                  aria-label="Design and implementation , Symbol table"
+                  data-class="toolTip-0-2-12"
+                  data-place="right"
+                  href=""
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Design and implementation , Symbol table
                 </a>
               </li>
             </div>
@@ -3454,15 +2294,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="0% done"
+                data-tip="100% done"
               >
-                DSC 562 Natural Language Processing
+                Operating Systems
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -3474,7 +2314,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -3503,19 +2343,68 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Natural Language Processing Specialization"
+                  aria-label="Introduction"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/specializations/natural-language-processing"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Natural Language Processing Specialization
+                  Introduction
+                </a>
+              </li>
+              <li
+                class="bookItem-0-2-13"
+              >
+                <span
+                  currentitem="false"
+                  data-tip="100% done"
+                >
+                  <svg
+                    class="CircularProgressbar progress-0-2-14"
+                    data-test-id="CircularProgressbar"
+                    viewBox="0 0 100 100"
+                  >
+                    <path
+                      class="CircularProgressbar-trail"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                    <path
+                      class="CircularProgressbar-path"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                  </svg>
+                </span>
+                <a
+                  aria-label="Processes,threads and deadlock"
+                  data-class="toolTip-0-2-12"
+                  data-place="right"
+                  href=""
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Processes,threads and deadlock
                 </a>
               </li>
             </div>
@@ -3526,15 +2415,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="0% done"
+                data-tip="100% done"
               >
-                DSC 564 Computer Vision
+                Web technology
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -3546,7 +2435,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -3575,19 +2464,68 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
                   </svg>
                 </span>
                 <a
-                  aria-label="Introduction to Computer Vision"
+                  aria-label="Html css ,js"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.udacity.com/course/introduction-to-computer-vision--ud810"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Introduction to Computer Vision
+                  Html css ,js
+                </a>
+              </li>
+              <li
+                class="bookItem-0-2-13"
+              >
+                <span
+                  currentitem="false"
+                  data-tip="100% done"
+                >
+                  <svg
+                    class="CircularProgressbar progress-0-2-14"
+                    data-test-id="CircularProgressbar"
+                    viewBox="0 0 100 100"
+                  >
+                    <path
+                      class="CircularProgressbar-trail"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                    <path
+                      class="CircularProgressbar-path"
+                      d="
+      M 50,50
+      m 0,-38
+      a 38,38 0 1 1 0,76
+      a 38,38 0 1 1 0,-76
+    "
+                      fill-opacity="0"
+                      stroke-width="24"
+                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
+                    />
+                  </svg>
+                </span>
+                <a
+                  aria-label="Client Side and Server Side programming"
+                  data-class="toolTip-0-2-12"
+                  data-place="right"
+                  href=""
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Client Side and Server Side programming
                 </a>
               </li>
             </div>
@@ -3598,15 +2536,15 @@ exports[`<Diploma /> should render correctly 1`] = `
             <summary>
               <span
                 currentitem="false"
-                data-tip="0% done"
+                data-tip="100% done"
               >
-                DSC 566 Cyber-Physical Systems
+                Artificial Intelligence
               </span>
               <div
                 style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
               >
                 <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
+                  style="height: 100%; width: 100%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
                 />
               </div>
             </summary>
@@ -3618,7 +2556,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -3647,163 +2585,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Cyber-Physical Systems Design & Analysis"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.udacity.com/course/cyber-physical-systems-design-analysis--ud9876"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Cyber-Physical Systems Design & Analysis
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="0% done"
-              >
-                DSC 567 Automotive Software Engineering
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
                       style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
                   </svg>
                 </span>
                 <a
-                  aria-label="Emerging Automotive Technologies"
+                  aria-label="Introduction and problem Solving"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.edx.org/micromasters/chalmersx-emerging-automotive-technologies"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Emerging Automotive Technologies
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="0% done"
-              >
-                DSC 568 Autonomous Systems Engineering
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Self-Driving Cars Specialization"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.coursera.org/specializations/self-driving-cars"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Self-Driving Cars Specialization
+                  Introduction and problem Solving
                 </a>
               </li>
               <li
@@ -3811,7 +2605,7 @@ exports[`<Diploma /> should render correctly 1`] = `
               >
                 <span
                   currentitem="false"
-                  data-tip="0% done"
+                  data-tip="100% done"
                 >
                   <svg
                     class="CircularProgressbar progress-0-2-14"
@@ -3840,140 +2634,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                       fill-opacity="0"
                       stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="Self-Driving Cars with Duckietown"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.edx.org/course/self-driving-cars-with-duckietown"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Self-Driving Cars with Duckietown
-                </a>
-              </li>
-            </div>
-          </details>
-          <details
-            class="courseDetails-0-2-9 optional-0-2-10"
-          >
-            <summary>
-              <span
-                currentitem="false"
-                data-tip="Optional Content: 0% done"
-              >
-                ENG 560 English VI
-              </span>
-              <div
-                style="width: 500px; height: 3px; background-color: hsl(220, 13%, 20%); margin-top: 3px;"
-              >
-                <div
-                  style="height: 100%; width: 0%; background-color: rgb(152, 195, 121); transition: width 500ms ease;"
-                />
-              </div>
-            </summary>
-            <div
-              class="bookPanel-0-2-11"
-            >
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
                       style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                     />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
                   </svg>
                 </span>
                 <a
-                  aria-label="Academic English: Writing Specialization"
+                  aria-label="Game Playing"
                   data-class="toolTip-0-2-12"
                   data-place="right"
-                  href="https://www.coursera.org/specializations/academic-english"
+                  href=""
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Academic English: Writing Specialization
-                </a>
-              </li>
-              <li
-                class="bookItem-0-2-13"
-              >
-                <span
-                  currentitem="false"
-                  data-tip="0% done"
-                >
-                  <svg
-                    class="CircularProgressbar progress-0-2-14"
-                    data-test-id="CircularProgressbar"
-                    viewBox="0 0 100 100"
-                  >
-                    <path
-                      class="CircularProgressbar-trail"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                    />
-                    <path
-                      class="CircularProgressbar-path"
-                      d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                      fill-opacity="0"
-                      stroke-width="24"
-                      style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                    />
-                  </svg>
-                </span>
-                <a
-                  aria-label="English for Research Publication Purposes Specialization"
-                  data-class="toolTip-0-2-12"
-                  data-place="right"
-                  href="https://www.coursera.org/specializations/english-for-research-publication-purposes"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  English for Research Publication Purposes Specialization
+                  Game Playing
                 </a>
               </li>
             </div>
@@ -3992,7 +2665,7 @@ exports[`<Diploma /> should render correctly 1`] = `
           >
             <span
               currentitem="false"
-              data-tip="18% done"
+              data-tip="100% done"
             >
               <svg
                 class="CircularProgressbar progress-0-2-14"
@@ -4021,19 +2694,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                   fill-opacity="0"
                   stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 195.78405417171592px;"
+                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                 />
               </svg>
             </span>
             <a
-              aria-label="The Missing Semester of Your CS Education"
+              aria-label="Software Testing and Quality Assurance"
               data-class="toolTip-0-2-12"
               data-place="right"
-              href="https://missing.csail.mit.edu/"
+              href=""
               rel="noopener noreferrer"
               target="_blank"
             >
-              The Missing Semester of Your CS Education
+              Software Testing and Quality Assurance
             </a>
           </li>
           <li
@@ -4075,14 +2748,14 @@ exports[`<Diploma /> should render correctly 1`] = `
               </svg>
             </span>
             <a
-              aria-label="Open Source Software Development Methods"
+              aria-label="Information Security"
               data-class="toolTip-0-2-12"
               data-place="right"
-              href="https://www.coursera.org/learn/open-source-software-development-methods?specialization=oss-development-linux-git"
+              href=""
               rel="noopener noreferrer"
               target="_blank"
             >
-              Open Source Software Development Methods
+              Information Security
             </a>
           </li>
           <li
@@ -4090,7 +2763,7 @@ exports[`<Diploma /> should render correctly 1`] = `
           >
             <span
               currentitem="false"
-              data-tip="0% done"
+              data-tip="100% done"
             >
               <svg
                 class="CircularProgressbar progress-0-2-14"
@@ -4119,19 +2792,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                   fill-opacity="0"
                   stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                 />
               </svg>
             </span>
             <a
-              aria-label="Cybersecurity Specialization"
+              aria-label="Data mining and Business Intelligence"
               data-class="toolTip-0-2-12"
               data-place="right"
-              href="https://www.coursera.org/specializations/cyber-security"
+              href=""
               rel="noopener noreferrer"
               target="_blank"
             >
-              Cybersecurity Specialization
+              Data mining and Business Intelligence
             </a>
           </li>
           <li
@@ -4139,7 +2812,7 @@ exports[`<Diploma /> should render correctly 1`] = `
           >
             <span
               currentitem="false"
-              data-tip="0% done"
+              data-tip="100% done"
             >
               <svg
                 class="CircularProgressbar progress-0-2-14"
@@ -4168,19 +2841,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                   fill-opacity="0"
                   stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                 />
               </svg>
             </span>
             <a
-              aria-label="Introduction to Kubernetes"
+              aria-label="Mobile Computing"
               data-class="toolTip-0-2-12"
               data-place="right"
-              href="https://www.edx.org/course/introduction-to-kubernetes"
+              href=""
               rel="noopener noreferrer"
               target="_blank"
             >
-              Introduction to Kubernetes
+              Mobile Computing
             </a>
           </li>
           <li
@@ -4188,7 +2861,7 @@ exports[`<Diploma /> should render correctly 1`] = `
           >
             <span
               currentitem="false"
-              data-tip="0% done"
+              data-tip="100% done"
             >
               <svg
                 class="CircularProgressbar progress-0-2-14"
@@ -4217,19 +2890,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                   fill-opacity="0"
                   stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                 />
               </svg>
             </span>
             <a
-              aria-label="Embedded Interface Design Specialization"
+              aria-label="Machine Learning"
               data-class="toolTip-0-2-12"
               data-place="right"
-              href="https://www.coursera.org/specializations/embedded-interface-design"
+              href=""
               rel="noopener noreferrer"
               target="_blank"
             >
-              Embedded Interface Design Specialization
+              Machine Learning
             </a>
           </li>
           <li
@@ -4237,7 +2910,7 @@ exports[`<Diploma /> should render correctly 1`] = `
           >
             <span
               currentitem="false"
-              data-tip="0% done"
+              data-tip="100% done"
             >
               <svg
                 class="CircularProgressbar progress-0-2-14"
@@ -4266,19 +2939,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                   fill-opacity="0"
                   stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
+                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                 />
               </svg>
             </span>
             <a
-              aria-label="Development of Secure Embedded Systems Specialization"
+              aria-label="Software Project Management"
               data-class="toolTip-0-2-12"
               data-place="right"
-              href="https://www.coursera.org/specializations/embedded-systems-security"
+              href=""
               rel="noopener noreferrer"
               target="_blank"
             >
-              Development of Secure Embedded Systems Specialization
+              Software Project Management
             </a>
           </li>
           <li
@@ -4286,7 +2959,7 @@ exports[`<Diploma /> should render correctly 1`] = `
           >
             <span
               currentitem="false"
-              data-tip="0% done"
+              data-tip="100% done"
             >
               <svg
                 class="CircularProgressbar progress-0-2-14"
@@ -4315,607 +2988,19 @@ exports[`<Diploma /> should render correctly 1`] = `
     "
                   fill-opacity="0"
                   stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                />
-              </svg>
-            </span>
-            <a
-              aria-label="Real-Time Embedded Systems Specialization"
-              data-class="toolTip-0-2-12"
-              data-place="right"
-              href="https://www.coursera.org/specializations/real-time-embedded-systems"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              Real-Time Embedded Systems Specialization
-            </a>
-          </li>
-          <li
-            class="bookItem-0-2-13"
-          >
-            <span
-              currentitem="false"
-              data-tip="0% done"
-            >
-              <svg
-                class="CircularProgressbar progress-0-2-14"
-                data-test-id="CircularProgressbar"
-                viewBox="0 0 100 100"
-              >
-                <path
-                  class="CircularProgressbar-trail"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
                   style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
                 />
-                <path
-                  class="CircularProgressbar-path"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                />
               </svg>
             </span>
             <a
-              aria-label="Introduction to High-Performance and Parallel Computing"
+              aria-label="Web Intelligence And Big Data"
               data-class="toolTip-0-2-12"
               data-place="right"
-              href="https://www.coursera.org/learn/introduction-high-performance-computing"
+              href=""
               rel="noopener noreferrer"
               target="_blank"
             >
-              Introduction to High-Performance and Parallel Computing
-            </a>
-          </li>
-          <li
-            class="bookItem-0-2-13"
-          >
-            <span
-              currentitem="false"
-              data-tip="0% done"
-            >
-              <svg
-                class="CircularProgressbar progress-0-2-14"
-                data-test-id="CircularProgressbar"
-                viewBox="0 0 100 100"
-              >
-                <path
-                  class="CircularProgressbar-trail"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                />
-                <path
-                  class="CircularProgressbar-path"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                />
-              </svg>
-            </span>
-            <a
-              aria-label="Creating Video Games"
-              data-class="toolTip-0-2-12"
-              data-place="right"
-              href="https://ocw.mit.edu/courses/comparative-media-studies-writing/cms-611j-creating-video-games-fall-2014/"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              Creating Video Games
-            </a>
-          </li>
-          <li
-            class="bookItem-0-2-13"
-          >
-            <span
-              currentitem="false"
-              data-tip="0% done"
-            >
-              <svg
-                class="CircularProgressbar progress-0-2-14"
-                data-test-id="CircularProgressbar"
-                viewBox="0 0 100 100"
-              >
-                <path
-                  class="CircularProgressbar-trail"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                />
-                <path
-                  class="CircularProgressbar-path"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                />
-              </svg>
-            </span>
-            <a
-              aria-label="CS50's Introduction to Game Development"
-              data-class="toolTip-0-2-12"
-              data-place="right"
-              href="https://www.edx.org/course/cs50s-introduction-to-game-development"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              CS50's Introduction to Game Development
-            </a>
-          </li>
-          <li
-            class="bookItem-0-2-13"
-          >
-            <span
-              currentitem="false"
-              data-tip="0% done"
-            >
-              <svg
-                class="CircularProgressbar progress-0-2-14"
-                data-test-id="CircularProgressbar"
-                viewBox="0 0 100 100"
-              >
-                <path
-                  class="CircularProgressbar-trail"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                />
-                <path
-                  class="CircularProgressbar-path"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                />
-              </svg>
-            </span>
-            <a
-              aria-label="An Introduction to Programming the Internet of Things Specialization"
-              data-class="toolTip-0-2-12"
-              data-place="right"
-              href="https://www.coursera.org/specializations/iot"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              An Introduction to Programming the Internet of Things Specialization
-            </a>
-          </li>
-          <li
-            class="bookItem-0-2-13"
-          >
-            <span
-              currentitem="false"
-              data-tip="0% done"
-            >
-              <svg
-                class="CircularProgressbar progress-0-2-14"
-                data-test-id="CircularProgressbar"
-                viewBox="0 0 100 100"
-              >
-                <path
-                  class="CircularProgressbar-trail"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                />
-                <path
-                  class="CircularProgressbar-path"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                />
-              </svg>
-            </span>
-            <a
-              aria-label="Data Literacy Specialization"
-              data-class="toolTip-0-2-12"
-              data-place="right"
-              href="https://www.coursera.org/specializations/data-literacy"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              Data Literacy Specialization
-            </a>
-          </li>
-          <li
-            class="bookItem-0-2-13"
-          >
-            <span
-              currentitem="false"
-              data-tip="0% done"
-            >
-              <svg
-                class="CircularProgressbar progress-0-2-14"
-                data-test-id="CircularProgressbar"
-                viewBox="0 0 100 100"
-              >
-                <path
-                  class="CircularProgressbar-trail"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                />
-                <path
-                  class="CircularProgressbar-path"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                />
-              </svg>
-            </span>
-            <a
-              aria-label="Mathematics for Machine Learning: Linear Algebra"
-              data-class="toolTip-0-2-12"
-              data-place="right"
-              href="https://www.coursera.org/learn/linear-algebra-machine-learning"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              Mathematics for Machine Learning: Linear Algebra
-            </a>
-          </li>
-          <li
-            class="bookItem-0-2-13"
-          >
-            <span
-              currentitem="false"
-              data-tip="0% done"
-            >
-              <svg
-                class="CircularProgressbar progress-0-2-14"
-                data-test-id="CircularProgressbar"
-                viewBox="0 0 100 100"
-              >
-                <path
-                  class="CircularProgressbar-trail"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                />
-                <path
-                  class="CircularProgressbar-path"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                />
-              </svg>
-            </span>
-            <a
-              aria-label="Mathematics for Machine Learning: Multivariate Calculus"
-              data-class="toolTip-0-2-12"
-              data-place="right"
-              href="https://www.coursera.org/learn/multivariate-calculus-machine-learning"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              Mathematics for Machine Learning: Multivariate Calculus
-            </a>
-          </li>
-          <li
-            class="bookItem-0-2-13"
-          >
-            <span
-              currentitem="false"
-              data-tip="0% done"
-            >
-              <svg
-                class="CircularProgressbar progress-0-2-14"
-                data-test-id="CircularProgressbar"
-                viewBox="0 0 100 100"
-              >
-                <path
-                  class="CircularProgressbar-trail"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                />
-                <path
-                  class="CircularProgressbar-path"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                />
-              </svg>
-            </span>
-            <a
-              aria-label="MATLAB and Octave for Beginners"
-              data-class="toolTip-0-2-12"
-              data-place="right"
-              href="https://www.edx.org/course/matlab-and-octave-for-beginners"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              MATLAB and Octave for Beginners
-            </a>
-          </li>
-          <li
-            class="bookItem-0-2-13"
-          >
-            <span
-              currentitem="false"
-              data-tip="0% done"
-            >
-              <svg
-                class="CircularProgressbar progress-0-2-14"
-                data-test-id="CircularProgressbar"
-                viewBox="0 0 100 100"
-              >
-                <path
-                  class="CircularProgressbar-trail"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                />
-                <path
-                  class="CircularProgressbar-path"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                />
-              </svg>
-            </span>
-            <a
-              aria-label="Data Mining Specialization"
-              data-class="toolTip-0-2-12"
-              data-place="right"
-              href="https://www.coursera.org/specializations/data-mining"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              Data Mining Specialization
-            </a>
-          </li>
-          <li
-            class="bookItem-0-2-13"
-          >
-            <span
-              currentitem="false"
-              data-tip="0% done"
-            >
-              <svg
-                class="CircularProgressbar progress-0-2-14"
-                data-test-id="CircularProgressbar"
-                viewBox="0 0 100 100"
-              >
-                <path
-                  class="CircularProgressbar-trail"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                />
-                <path
-                  class="CircularProgressbar-path"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                />
-              </svg>
-            </span>
-            <a
-              aria-label="Big Data Specialization"
-              data-class="toolTip-0-2-12"
-              data-place="right"
-              href="https://www.coursera.org/specializations/big-data"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              Big Data Specialization
-            </a>
-          </li>
-          <li
-            class="bookItem-0-2-13"
-          >
-            <span
-              currentitem="false"
-              data-tip="0% done"
-            >
-              <svg
-                class="CircularProgressbar progress-0-2-14"
-                data-test-id="CircularProgressbar"
-                viewBox="0 0 100 100"
-              >
-                <path
-                  class="CircularProgressbar-trail"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                />
-                <path
-                  class="CircularProgressbar-path"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                />
-              </svg>
-            </span>
-            <a
-              aria-label="Practical Data Science with MATLAB Specialization"
-              data-class="toolTip-0-2-12"
-              data-place="right"
-              href="https://www.coursera.org/specializations/practical-data-science-matlab"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              Practical Data Science with MATLAB Specialization
-            </a>
-          </li>
-          <li
-            class="bookItem-0-2-13"
-          >
-            <span
-              currentitem="false"
-              data-tip="0% done"
-            >
-              <svg
-                class="CircularProgressbar progress-0-2-14"
-                data-test-id="CircularProgressbar"
-                viewBox="0 0 100 100"
-              >
-                <path
-                  class="CircularProgressbar-trail"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 0px;"
-                />
-                <path
-                  class="CircularProgressbar-path"
-                  d="
-      M 50,50
-      m 0,-38
-      a 38,38 0 1 1 0,76
-      a 38,38 0 1 1 0,-76
-    "
-                  fill-opacity="0"
-                  stroke-width="24"
-                  style="stroke-dasharray: 238.76104167282426px 238.76104167282426px; stroke-dashoffset: 238.76104167282426px;"
-                />
-              </svg>
-            </span>
-            <a
-              aria-label="Computer Architecture"
-              data-class="toolTip-0-2-12"
-              data-place="right"
-              href="https://www.coursera.org/learn/comparch"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              Computer Architecture
+              Web Intelligence And Big Data
             </a>
           </li>
         </details>
@@ -4923,8 +3008,11 @@ exports[`<Diploma /> should render correctly 1`] = `
       <div
         class="__react_component_tooltip t00000000-0000-4000-8000-000000000000 place-top type-dark"
         data-id="tooltip"
+        id="t00000000-0000-4000-8000-000000000000"
       >
-        <style>
+        <style
+          aria-hidden="true"
+        >
           
   	.t00000000-0000-4000-8000-000000000000 {
 	    color: #fff;
