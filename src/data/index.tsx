@@ -2,7 +2,7 @@ import React from 'react';
 import Greeter from '../views/Greeter';
 import Diploma from '../views/Diploma';
 import { PageLink, TabLink } from '../models';
-import { jsOrange, midBlue, green } from '../theme/colors';
+import { jsOrange, midBlue, green, purple } from '../theme/colors';
 
 import staticData from './json/static.json';
 import contactData from './json/contact.json';
@@ -56,6 +56,13 @@ export const tabs: TabLink[] = [
     icon: 'university',
     color: midBlue,
     mdFileName: 'education',
+  },
+  {
+    name: 'experience.yml',
+    url: '/experience',
+    icon: 'code-branch',
+    color: purple,
+    mdFileName: 'experience',
   },
   {
     name: 'projects.config',

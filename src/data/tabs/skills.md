@@ -1,40 +1,46 @@
 ### Technical skills
 
-- Machine learning Developement 
-- Artificial Intelligence
-- Web Development (End-to-End)
-- Responsive Design
-- Mobile Development (Hybrid/Native)
-- Game Development (Phaser js)
+- Distributed backend & system design (HLD / LLD)
+- Production AI: agents, RAG, LLM post-training and evaluation
+- Event-driven architecture and high-availability systems
+- Staff-level technical leadership and mentoring
 
 
-### Programming languages / tech stacks
+### Distributed backend & system design
 
-- In modern times:
-  - Python
-  - C++
-  - Dart (w/ Flutter)
-  - JavaScript/TypeScript (4+ years)
-    - React.js
-    - Node.js
-    - Express.js
-    - Angular
-    - Nest.js
-  - Python Libraries
-    - Plotly
-    - Pandas
-    - Numpy
-    - cuDF
-    - SKLearn
-    - Seaborn
-- In ancient times:
-  - Java (~1 year)
-  - PHP/MySQL (~1 year)
+- Java (Spring Boot), Python (FastAPI), Node.js (Express.js), C++, .NET
+- Microservices, RESTful APIs, WebSockets, GraphQL
+- Apache Kafka, Redis, idempotent transactions, concurrency
+- High-availability and low-latency design
 
-### DataBases
-- Mongo Db
-- SQL
- 
+### GenAI, agentic systems & ML
+
+- LLMs: OpenAI, Azure OpenAI, Claude
+- Multi-agent orchestration: LangGraph, LangChain, CrewAI
+- Model Context Protocol (MCP / FastMCP)
+- RAG with Pinecone, FAISS, pgvector
+- LLM post-training: SFT and Reinforcement Learning
+- LLM evaluation & observability: LangSmith, Langfuse, Promptfoo
+- PyTorch, TensorFlow, NLP, Voice/Speech AI (ASR, WebRTC)
+
+### Databases, cloud & infrastructure
+
+- PostgreSQL, MongoDB, MySQL
+- Databricks (Unity Catalog, PySpark)
+- AWS (EKS, ECS, Lambda, S3, Bedrock, CloudWatch), GCP, Azure
+- Docker, Kubernetes, GitHub Actions, ArgoCD
+- OAuth2 / JWT, distributed tracing and alerting
+
+### Front-end
+
+- JavaScript/TypeScript, React.js, Next.js
+
+### Staff engineering & leadership
+
+- Cross-team architectural governance
+- RFCs / ERDs, build-vs-buy trade-offs
+- Production on-call, incident postmortems
+- Code and architecture reviews, mentoring
 
 ### Preferences 🙏
 

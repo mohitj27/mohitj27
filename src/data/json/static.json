@@ -1,8 +1,9 @@
 {
   "mainLine": "Hi! I'm Mohit.",
   "typed": [
-    "I'm a Developer.",
-    "I'm an <a href='/ai' target='_blank'>Machine Learning</a> Developer.",
+    "I'm a Staff Software Engineer.",
+    "I build distributed backend systems.",
+    "I ship production <a href='/ai' target='_blank'>AI</a> platforms.",
     "I'm a <a href='/swe'><strong>Software Engineer</strong></a>. :)"
   ]
 }

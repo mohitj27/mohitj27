@@ -2,12 +2,12 @@
 
 - [Artificial Intelligence](/ai)
 
-  - Master's Program
-  - 2021-22
+  - Master's Degree
+  - Imperial College of London | University of Southampton
+  - Deep Learning, Natural Language Processing, AI System Design
 
 - [Computer Science and Engineering](/swe)
 
-  - Guru gobind Singh Indraprastha University
+  - Guru Gobind Singh Indraprastha University
   - Bachelor's Degree
-  - 2015-2019
-
+  

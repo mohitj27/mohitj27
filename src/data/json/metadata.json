@@ -1,7 +1,7 @@
 {
-  "title": "Mohit Jain | Software Engineer",
-  "description": "Mohit Jain's personal portfolio website",
-  "keywords": "Mohit Jain, JavaScript, TypeScript, React, Fullstack JavaScript, Node, Flutter, Dart, Vue, MongoDB, MEAN stack, MERN stack, GatsbyJS, NextJS, Bilen Adam, Astroloci",
+  "title": "Mohit Jain | Staff Software Engineer",
+  "description": "Mohit Jain: Staff Software Engineer / SDE-3 specialising in distributed backend systems and production AI.",
+  "keywords": "Mohit Jain, Staff Software Engineer, SDE-3, Distributed Systems, Java, Spring Boot, Kafka, Redis, Python, FastAPI, Node.js, AWS, Kubernetes, LangGraph, LangChain, MCP, RAG, LLM, Generative AI, Microservices",
   "homepage": "https://www.mohitcoder.ninja/",
   "themeColor": "#21252b",
   "image": "https://turali.js.org/images/logo512.png",
